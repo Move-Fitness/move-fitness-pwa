@@ -1,7 +1,7 @@
 {
-  "name": "MOVE Fitness Test",
-  "short_name": "MOVE Test",
-  "description": "Datenfreie PWA-Testanwendung fuer MOVE Fitness",
+  "name": "MOVE Fitness Mobil Test",
+  "short_name": "MOVE Mobil",
+  "description": "Separate lokale MOVE Fitness PWA-Testversion ohne echte Trainingsdaten",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -19,13 +19,7 @@
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "purpose": "any maskable"
     }
   ]
 }

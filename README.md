@@ -1,14 +1,18 @@
-# MOVE Fitness PWA Test
+# MOVE Fitness Mobil Test
 
-Datenfreie Demonstration einer installierbaren Progressive Web App. **Nicht** die echte MOVE-Fitness-App.
+Separate, **datenfreie** PWA-Demonstration mit Homework, Physiostudio, Stoppuhr und Monatskalender. Neue Testeinträge werden nur lokal in IndexedDB gespeichert. Keine echten Konten, keine OneDrive-Synchronisierung, kein Zugriff auf die PC-JSON-Dateien.
 
-## GitHub Pages
-1. Die sechs Dateien dieses Pakets in das **Hauptverzeichnis** des öffentlichen Repositorys `move-fitness-pwa` hochladen. Nicht die ZIP-Datei hochladen.
-2. `Settings` → `Pages` → `Build and deployment`: `Deploy from a branch`, Branch `main`, Ordner `/(root)`, dann `Save`.
-3. Die von GitHub angezeigte HTTPS-Adresse auf dem Xiaomi in Chrome öffnen.
-4. Chrome-Menü → `App installieren` (falls angeboten) oder `Zum Startbildschirm hinzufügen`.
-5. Offline-Test nach einmaligem vollständigen Laden durchführen.
+## Sicherheit
+Nicht die vollständige private PC-App oder JSON-Dateien in das öffentliche GitHub-Repository hochladen.
 
-**Datenschutz:** Niemals persönliche JSON-Daten, Passwörter, Konfigurationsdateien oder die komplette private MOVE-App in dieses öffentliche Repository laden.
+## Installation
+ZIP entpacken und **nur die enthaltenen Dateien** in das bestehende Repository `move-fitness-pwa` hochladen (Dateien im Hauptverzeichnis). Das überschreibt die bisherige PWA-Testseite. In Chrome auf dem Xiaomi die GitHub-Pages-Adresse öffnen; die vorhandene Installation gegebenenfalls neu laden. Offline-Test nach einmaligem Online-Laden.
 
-Diese Testseite hat **keine** OneDrive-Anbindung oder Datensynchronisierung.
+## Testumfang
+- Homework- und Physiostudio-Testeinträge anlegen
+- Anzeige der lokalen Einträge und Summen
+- Aktuellen Monat im Kalender anzeigen
+- Stoppuhr starten, pausieren und stoppen
+- Testdaten exportieren und löschen
+
+**Einschränkungen:** keine Passwortanmeldung, kein echter Datenimport, keine Trainingspläne, keine OneDrive-Verbindung. Die Stoppuhr speichert nicht automatisch ein Training. Für das Symbol wird zunächst ein neutrales MOVE-Testlogo verwendet.
